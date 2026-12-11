@@ -1,0 +1,18 @@
+resources:
+  jobs:
+    asset_deploy_job_1:
+      name: asset_deploy_job_1
+      tasks:
+        - task_key: asset_notebook_1
+          notebook_task:
+            notebook_path: ../../src/notebooks/notebook_1.ipynb
+            source: WORKSPACE
+          environment_key: Default
+      queue:
+        enabled: false
+      environments:
+        - environment_key: Default
+          spec:
+            environment_version: "6"
+      performance_target: PERFORMANCE_OPTIMIZED
+      parent_path: /Workspace/Users/nareshgiduthuri1@gmail.com
